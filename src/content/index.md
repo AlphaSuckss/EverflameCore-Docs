@@ -1,0 +1,41 @@
+---
+title: "Everflame Core"
+nav_title: "Overview"
+description: "What Everflame Core does, what it needs and where to get it."
+order: 1
+---
+Everflame Core is a NeoForge 1.21.1 mod with extra fixes and features for the Everflame server. Each part only turns
+on when the mods it's for are installed, so nothing else is required.
+
+## What it does
+
+- **Stellara's sky under shaders.** Keeps Stellara's stars, auroras, planets and constellations visible with an Iris
+  shader pack on. See [Stellara and shaders](/features/stellara-shaders).
+- **Configurable mace and spears.** Set the damage, cooldown and a damage cap for the mace and Vanilla Backport's
+  spears. See [Mace and spears](/features/mace-and-spears).
+- **Overgeared for the whole pack.** Metal gear from the pack's mods is forged on Overgeared's Smithing Anvil, quality
+  works on every weapon and piece of armour, and steel turns up in structure chests. See [Overgeared](/features/overgeared).
+- **Staff tools:** [vanish](/staff/vanish), [social spy](/staff/social-spy),
+  [inventory viewing](/staff/inventory-viewing) and [extra commands](/staff/commands) that FTB Essentials doesn't
+  have.
+
+## Requirements
+
+- Minecraft 1.21.1 with NeoForge.
+- Everflame Core on **both the client and the server**.
+
+Everything else is optional:
+
+| Mod | What Everflame Core adds |
+|---|---|
+| Stellara + Iris | Stellara's sky kept under shader packs |
+| Vanilla Backport | Configurable spear stats |
+| Overgeared | Forging for the pack's metal gear, quality on all gear, structure loot |
+| Roughly Enough Items | Pages for every Overgeared recipe type |
+| FTB Essentials | `/tptoggle` blocks its `/tpa`; vanished players are hidden from its `/near` |
+| Discord Integration | Vanish join and leave messages on Discord; vanished players kept off Discord |
+| Curios API | Curios slots in `/view` |
+
+## Download
+
+Everflame Core is on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/everflame-core).

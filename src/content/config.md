@@ -1,0 +1,28 @@
+---
+title: "Config"
+nav_title: "Config"
+description: "Where the settings are and how to change them."
+order: 2
+---
+Everflame Core has four config files. Each feature's page lists its own settings.
+
+| File | Side | What's in it |
+|---|---|---|
+| `config/everflame_core-client.toml` | Each player | [Stellara and shaders](/features/stellara-shaders) |
+| `config/everflame_core-server.toml` | Server, synced to players | [Mace and spears](/features/mace-and-spears) |
+| `config/everflame_core-common.toml` | Both | [Overgeared](/features/overgeared) |
+| `config/everflame_core-staff.toml` | Server | All the [staff tools](/staff/vanish) and [commands](/staff/commands) |
+
+## Changing settings
+
+- **In game:** Mods, Everflame Core, Config. On a dedicated server NeoForge doesn't let players change the server's
+  config, so edit the file on the server instead.
+- **In the file:** most changes are picked up while the game is running. Turning a staff command on or off needs a
+  restart, and Overgeared recipe changes need `/reload`.
+- **For one world:** a copy of a server config in the world's `serverconfig/` folder overrides the one in `config/`.
+  Modpacks can ship defaults in `defaultconfigs/`.
+
+## Turning things off
+
+Every part has its own switch: `stellaraShaderFix` for the sky, `[overgeared]` `enabled` for Overgeared, and an
+`enabled` switch for each staff tool and each extra command. Weapon stats left at their defaults stay vanilla.
