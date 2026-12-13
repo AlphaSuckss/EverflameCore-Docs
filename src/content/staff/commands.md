@@ -1,7 +1,7 @@
 ---
 title: "Commands"
 description: "Every command Everflame Core adds, who can use it, and its settings."
-order: 4
+order: 5
 ---
 Everflame Core adds the everyday commands FTB Essentials doesn't have. Commands FTB Essentials already has, like
 homes, warps, `/tpa`, `/heal`, `/fly` and `/invsee`, are left to it.
@@ -21,7 +21,7 @@ Permissions are op levels; no permissions mod is needed. Level 0 means everyone.
 | `/repair` | 2 | Fully repair the item in your hand. |
 | `/flyspeed <0-10> [players]` | 2 | Change flying speed; 1 is normal. `/flyspeed reset` sets it back. |
 | `/grindstone` | 2 | Open a grindstone anywhere. |
-| `/realname <nickname>` | 0 | Find out who's behind a nickname. |
+| `/realname <nickname>` | 0 | Find out who's behind a nickname. See [Nicknames](/staff/nicknames). |
 | `/rules` | 0 | Show the server rules. |
 | `/motd` | 0 | Show the message of the day. Off by default. |
 | `/suicide` | 0 | Kill yourself, for when you're stuck. |

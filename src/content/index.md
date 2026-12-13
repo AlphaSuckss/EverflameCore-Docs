@@ -16,8 +16,8 @@ on when the mods it's for are installed, so nothing else is required.
 - **Overgeared for the whole pack.** Metal gear from the pack's mods is forged on Overgeared's Smithing Anvil, quality
   works on every weapon and piece of armour, and steel turns up in structure chests. See [Overgeared](/features/overgeared).
 - **Staff tools:** [vanish](/staff/vanish), [social spy](/staff/social-spy),
-  [inventory viewing](/staff/inventory-viewing) and [extra commands](/staff/commands) that FTB Essentials doesn't
-  have.
+  [inventory viewing](/staff/inventory-viewing), [coloured nicknames](/staff/nicknames) and
+  [extra commands](/staff/commands) that FTB Essentials doesn't have.
 
 ## Requirements
 
@@ -32,7 +32,7 @@ Everything else is optional:
 | Vanilla Backport | Configurable spear stats |
 | Overgeared | Forging for the pack's metal gear, quality on all gear, structure loot |
 | Roughly Enough Items | Pages for every Overgeared recipe type |
-| FTB Essentials | `/tptoggle` blocks its `/tpa`; vanished players are hidden from its `/near` |
+| FTB Essentials | Coloured nicknames; `/tptoggle` blocks its `/tpa`; vanished players are hidden from its `/near` |
 | Discord Integration | Vanish join and leave messages on Discord; vanished players kept off Discord |
 | Curios API | Curios slots in `/view` |
 
