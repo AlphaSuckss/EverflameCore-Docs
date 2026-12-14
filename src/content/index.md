@@ -17,6 +17,8 @@ on when the mods it's for are installed, so nothing else is required.
   works on every weapon and piece of armour, and steel turns up in structure chests. See [Overgeared](/features/overgeared).
 - **Texas Hold'em.** Staff can switch MineVegas Casino's poker tables to player-vs-player Texas Hold'em. See
   [Texas Hold'em](/features/texas-holdem).
+- **Rick's Stuff acid kept a secret.** Real and fake acid look the same to players outside creative mode, even with
+  Jade or F3. See [Rick's Stuff acid](/features/ricks-stuff-acid).
 - **Staff tools:** [vanish](/staff/vanish), [social spy](/staff/social-spy),
   [inventory viewing](/staff/inventory-viewing), [coloured nicknames](/staff/nicknames) and
   [extra commands](/staff/commands) that FTB Essentials doesn't have.
@@ -35,6 +37,7 @@ Everything else is optional:
 | Overgeared | Forging for the pack's metal gear, quality on all gear, structure loot |
 | Roughly Enough Items | Pages for every Overgeared recipe type |
 | MineVegas Casino | Texas Hold'em on its poker tables |
+| Rick's Stuff | Real and fake acid look the same outside creative mode (Jade, F3, buckets) |
 | FTB Essentials | Coloured nicknames; `/tptoggle` blocks its `/tpa`; vanished players are hidden from its `/near` |
 | Discord Integration | Vanish join and leave messages on Discord; vanished players kept off Discord |
 | Curios API | Curios slots in `/view` |
