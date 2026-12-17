@@ -16,6 +16,16 @@ With Alex's Caves and Lithostitched both installed, Everflame Core tells Alex's 
 belongs to when the world loads, before any chunks generate. The cave biomes then generate as they would without
 Regions Unexplored, and `/locate biome` finds them.
 
+Lithostitched also lets Regions Unexplored's cave biomes (such as Inferno, Prismachasm and Redstone Caves) take over
+up to a third of each Alex's Caves biome, which never happens without Lithostitched. Everflame Core keeps Alex's Caves'
+cave biomes whole, so the Abyssal Chasm and the others come out at full size. Regions Unexplored's cave biomes still
+generate everywhere else.
+
+With Tectonic, oceans are deeper, so the Abyssal Chasm starts lower too: about 20 blocks below y=0 instead of near
+y=0. `/locate biome alexscaves:abyssal_chasm` run near sea level can miss it, because the command only checks every
+64 blocks up and down. Run it from deep underground instead:
+`execute positioned ~ -40 ~ run locate biome alexscaves:abyssal_chasm`.
+
 Only chunks generated after the fix is in place get cave biomes. Areas players have already explored stay as they
 are.
 
@@ -28,3 +38,4 @@ In `config/everflame_core-alexs_caves.toml`, under `[alexs_caves]`:
 | Setting | Default | What it does |
 |---|---|---|
 | `fixCaveBiomes` | `true` | Alex's Caves' cave biomes generate when Lithostitched wraps the world's biomes. Off: Alex's Caves is left as it is. A change needs a server restart. |
+| `keepWholeCaveBiomes` | `true` | Other mods' biomes added through Lithostitched (Regions Unexplored's cave biomes) don't replace parts of Alex's Caves' cave biomes. Off: they take up to a third of each cave biome. Applies to chunks generated after the change. |

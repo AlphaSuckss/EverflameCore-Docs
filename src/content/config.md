@@ -28,5 +28,5 @@ Everflame Core has eight config files. Each feature's page lists its own setting
 
 ## Turning things off
 
-Every part has its own switch: `stellaraShaderFix` for the sky, `[overgeared]` `enabled` for Overgeared, `[holdem]` `enabled` for Texas Hold'em, `hideAcidKind` for Rick's Stuff acid, `[permissions]` `enabled` for command permissions, `fixCaveBiomes` for Alex's Caves biomes, and an
+Every part has its own switch: `stellaraShaderFix` for the sky, `[overgeared]` `enabled` for Overgeared, `[holdem]` `enabled` for Texas Hold'em, `hideAcidKind` for Rick's Stuff acid, `[permissions]` `enabled` for command permissions, `fixCaveBiomes` and `keepWholeCaveBiomes` for Alex's Caves biomes, and an
 `enabled` switch for each staff tool and each extra command. Weapon stats left at their defaults stay vanilla.
