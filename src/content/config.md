@@ -4,7 +4,7 @@ nav_title: "Config"
 description: "Where the settings are and how to change them."
 order: 2
 ---
-Everflame Core has seven config files. Each feature's page lists its own settings.
+Everflame Core has eight config files. Each feature's page lists its own settings.
 
 | File | Side | What's in it |
 |---|---|---|
@@ -15,6 +15,7 @@ Everflame Core has seven config files. Each feature's page lists its own setting
 | `config/everflame_core-casino.toml` | Server | [Texas Hold'em](/features/texas-holdem) |
 | `config/everflame_core-ricks_stuff.toml` | Server, synced to players | [Rick's Stuff acid](/features/ricks-stuff-acid) |
 | `config/everflame_core-permissions.toml` | Server | [Command permissions](/features/permissions) |
+| `config/everflame_core-alexs_caves.toml` | Server | [Alex's Caves biomes](/features/alexs-caves) |
 
 ## Changing settings
 
@@ -27,5 +28,5 @@ Everflame Core has seven config files. Each feature's page lists its own setting
 
 ## Turning things off
 
-Every part has its own switch: `stellaraShaderFix` for the sky, `[overgeared]` `enabled` for Overgeared, `[holdem]` `enabled` for Texas Hold'em, `hideAcidKind` for Rick's Stuff acid, `[permissions]` `enabled` for command permissions, and an
+Every part has its own switch: `stellaraShaderFix` for the sky, `[overgeared]` `enabled` for Overgeared, `[holdem]` `enabled` for Texas Hold'em, `hideAcidKind` for Rick's Stuff acid, `[permissions]` `enabled` for command permissions, `fixCaveBiomes` for Alex's Caves biomes, and an
 `enabled` switch for each staff tool and each extra command. Weapon stats left at their defaults stay vanilla.
