@@ -23,6 +23,8 @@ on when the mods it's for are installed, so nothing else is required.
   from UniversalPerms. See [Command permissions](/features/permissions).
 - **Alex's Caves biomes with Regions Unexplored.** Alex's Caves' cave biomes generate again when Regions Unexplored
   (through Lithostitched) is installed. See [Alex's Caves biomes](/features/alexs-caves).
+- **Mob Effects VFX fixes.** Turtle helmets no longer disconnect players, and effects on far-away mobs no longer fill
+  the log with errors. See [Mob Effects VFX](/features/mob-effects-vfx).
 - **Staff tools:** [vanish](/staff/vanish), [social spy](/staff/social-spy),
   [inventory viewing](/staff/inventory-viewing), [coloured nicknames](/staff/nicknames) and
   [extra commands](/staff/commands) that FTB Essentials doesn't have.
@@ -44,6 +46,7 @@ Everything else is optional:
 | Rick's Stuff | Real and fake acid look the same outside creative mode (Jade, F3, buckets) |
 | LuckPerms or FTB Ranks | Permission nodes for every command |
 | Alex's Caves + Lithostitched | Cave biomes generate with Regions Unexplored installed |
+| Mob Effects VFX | Turtle helmets no longer disconnect players; effects only go to players who can see the mob |
 | FTB Essentials | Coloured nicknames; `/tptoggle` blocks its `/tpa`; vanished players are hidden from its `/near` |
 | Discord Integration | Vanish join and leave messages on Discord; vanished players kept off Discord |
 | Curios API | Curios slots in `/view` |

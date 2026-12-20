@@ -16,6 +16,7 @@ Everflame Core has eight config files. Each feature's page lists its own setting
 | `config/everflame_core-ricks_stuff.toml` | Server, synced to players | [Rick's Stuff acid](/features/ricks-stuff-acid) |
 | `config/everflame_core-permissions.toml` | Server | [Command permissions](/features/permissions) |
 | `config/everflame_core-alexs_caves.toml` | Server | [Alex's Caves biomes](/features/alexs-caves) |
+| `config/everflame_core-mob_effects_vfx.toml` | Server, synced to players | [Mob Effects VFX](/features/mob-effects-vfx) |
 
 ## Changing settings
 
@@ -28,5 +29,5 @@ Everflame Core has eight config files. Each feature's page lists its own setting
 
 ## Turning things off
 
-Every part has its own switch: `stellaraShaderFix` for the sky, `[overgeared]` `enabled` for Overgeared, `[holdem]` `enabled` for Texas Hold'em, `hideAcidKind` for Rick's Stuff acid, `[permissions]` `enabled` for command permissions, `fixCaveBiomes` and `keepWholeCaveBiomes` for Alex's Caves biomes, and an
+Every part has its own switch: `stellaraShaderFix` for the sky, `[overgeared]` `enabled` for Overgeared, `[holdem]` `enabled` for Texas Hold'em, `hideAcidKind` for Rick's Stuff acid, `[permissions]` `enabled` for command permissions, `fixCaveBiomes` and `keepWholeCaveBiomes` for Alex's Caves biomes, `onlyNearbyPlayers`, `neverSendFromClient` and `ignoreMissingMobs` for Mob Effects VFX, and an
 `enabled` switch for each staff tool and each extra command. Weapon stats left at their defaults stay vanilla.
