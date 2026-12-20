@@ -35,6 +35,12 @@ pack's structure chests too.
 REI shows every Overgeared recipe: forging, alloy smelting, nether alloy smelting, casting, knapping, cooling and
 grinding.
 
+## Jade
+
+Overgeared adds a copper tier between stone and iron, and a steel tier between iron and diamond. Jade doesn't know
+them, so it showed an iron pickaxe for iron ore, where copper is enough, and a diamond one for obsidian, where steel
+is enough. Everflame Core makes Jade show Overgeared's copper and steel tools instead.
+
 ## Settings
 
 In `config/everflame_core-common.toml`, under `[overgeared]`. Run `/reload` after changing recipe settings.
@@ -42,6 +48,7 @@ In `config/everflame_core-common.toml`, under `[overgeared]`. Run `/reload` afte
 | Setting | Default | What it does |
 |---|---|---|
 | `enabled` | `true` | Everything on this page. |
+| `jadeToolTiers` | `true` | Jade shows copper and steel tools as the tool a block needs. Each player's own setting, applies right away. |
 | `forging.<mod id>` | `true` | Forge that mod's gear. `false` gives it back its normal recipes. |
 | `forging.keepAsCrafting` | empty | Recipe ids to leave on the crafting table, like `twilightforest:equipment/ironwood_sword`. |
 | `forging.heatModdedIngots` | `true` | Modded ingots can be heated. |
