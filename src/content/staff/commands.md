@@ -4,7 +4,8 @@ description: "Every command Everflame Core adds, who can use it, and its setting
 order: 5
 ---
 Everflame Core adds the everyday commands FTB Essentials doesn't have. Commands FTB Essentials already has, like
-homes, warps, `/tpa`, `/heal`, `/fly` and `/invsee`, are left to it.
+homes, warps, `/tpa`, `/heal`, `/fly` and `/invsee`, are left to it. The exception is `/nickname`, which Everflame Core
+replaces.
 
 Permissions are op levels; no permissions mod is needed. Level 0 means everyone.
 
@@ -13,7 +14,8 @@ Permissions are op levels; no permissions mod is needed. Level 0 means everyone.
 | `/vanish` | 2 | Disappear completely. See [Vanish](/staff/vanish). |
 | `/socialspy` | 2 | See private messages. See [Social spy](/staff/social-spy). |
 | `/view` | 2 | Open someone's inventory, ender chest or Curios slots. See [Inventory viewing](/staff/inventory-viewing). |
-| `/tptoggle` | 0 | Stop or allow FTB Essentials `/tpa` and `/tpahere` requests to you. Staff can still send them. |
+| `/tptoggle` | 0 | Stop or allow FTB Essentials `/tpa` and `/tpahere` requests to you. Staff can still send them, [unless you turn that off](/staff/teleports). |
+| `/nickname set <name>`, `/nickname clear` | 0 | Set or remove your nickname. See [Nicknames](/staff/nicknames). |
 | `/top` | 2 | Go to the highest block above you. |
 | `/day`, `/night` | 2 | Skip to the next morning or nightfall. |
 | `/gametime` | 0 | Show the day number and time of day. |

@@ -26,8 +26,8 @@ on when the mods it's for are installed, so nothing else is required.
 - **Mob Effects VFX fixes.** Turtle helmets no longer disconnect players, and effects on far-away mobs no longer fill
   the log with errors. See [Mob Effects VFX](/features/mob-effects-vfx).
 - **Staff tools:** [vanish](/staff/vanish), [social spy](/staff/social-spy),
-  [inventory viewing](/staff/inventory-viewing), [coloured nicknames](/staff/nicknames) and
-  [extra commands](/staff/commands) that FTB Essentials doesn't have.
+  [inventory viewing](/staff/inventory-viewing), [Essential Commands' nicknames](/staff/nicknames),
+  [teleport rules](/staff/teleports) and [extra commands](/staff/commands) that FTB Essentials doesn't have.
 
 ## Requirements
 
@@ -47,7 +47,7 @@ Everything else is optional:
 | LuckPerms or FTB Ranks | Permission nodes for every command |
 | Alex's Caves + Lithostitched | Cave biomes generate with Regions Unexplored installed |
 | Mob Effects VFX | Turtle helmets no longer disconnect players; effects only go to players who can see the mob |
-| FTB Essentials | Coloured nicknames; `/tptoggle` blocks its `/tpa`; vanished players are hidden from its `/near` |
+| FTB Essentials | [Rules](/staff/teleports) for teleports between dimensions and for ops; `/tptoggle` blocks its `/tpa`; vanished players are hidden from its `/near` |
 | Discord Integration | Vanish join and leave messages on Discord; vanished players kept off Discord |
 | Curios API | Curios slots in `/view` |
 
